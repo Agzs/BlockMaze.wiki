@@ -22,14 +22,16 @@ web3.version.api
 ```
 显示`web3.js`版本为`v0.20.1`，更多操作可参考[JavaScript API](https://github.com/ethereum/wiki/wiki/JavaScript-API)
 
-4. 运行geth
+3. 运行geth
 ```
 编译go-ethereum
-运行geth
-调用新修改添加的接口函数，比如某个交易
+运行geth命令行，调用新修改添加的接口函数，比如某个交易
+web3.version.api
 ```
+显示`web3.js`版本为`v0.20.1`，更多操作可参考[JavaScript API](https://github.com/ethereum/wiki/wiki/JavaScript-API)
 
-5. 参考
+
+4. 参考
 
 [以太坊官方文档](https://github.com/ethereum/wiki/wiki)
 
