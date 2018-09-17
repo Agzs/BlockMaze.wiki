@@ -33,6 +33,8 @@ web3.version.api
 
 4. 参考
 
-[以太坊官方文档](https://github.com/ethereum/wiki/wiki)
+[JavaScript API中文文档](http://web3.tryblockchain.org/Web3.js-api-refrence.html)
 
 [以太坊 web3.js 打包编译发布过程](https://blog.csdn.net/zhuweiqin2937/article/details/82532257)
+
+[以太坊官方文档](https://github.com/ethereum/wiki/wiki)
