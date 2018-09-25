@@ -1,6 +1,8 @@
 ### 方案设计
 [VNT零知识设计方案](https://github.com/Agzs/VNT/wiki/VNT%E9%9B%B6%E7%9F%A5%E8%AF%86%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88)
 
+[方案设计图](https://github.com/Agzs/VNT/wiki/%E6%96%B9%E6%A1%88%E8%AE%BE%E8%AE%A1%E5%9B%BE)
+
 ### 方案实现
 [实现细节思考](https://github.com/Agzs/VNT/wiki/%E6%96%B9%E6%A1%88%E5%AE%9E%E7%8E%B0%E7%BB%86%E8%8A%82%E6%80%9D%E8%80%83)
 
