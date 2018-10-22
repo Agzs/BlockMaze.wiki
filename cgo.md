@@ -36,3 +36,4 @@ func main(){
 #include "wraplibsnark.hpp"
 */
 ```
+-lsnark是libsnark的动态库 -lmyshare是封装接口后的动态库  -lgmp -lgmp++一定要加（原因未知）
