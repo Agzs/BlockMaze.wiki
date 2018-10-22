@@ -1,7 +1,23 @@
-golang的cgo支持调用C++的方法:extern "C"    
-'''
+golang的cgo支持调用C++的方法:extern "C"
+
+c.h c.c封装了c++代码
+
+https://www.cnblogs.com/sohoer2003/p/4329085.html
+```
+#pragma once
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+void test();
+#ifdef __cplusplus    
+}
+#endif 
+```
+需要被go调用的函数声明写入   extern "C"
+```
 package main
-// #cgo LDFLAGS: -L . -lc_test -lstdc++
+// #cgo LDFLAGS: -L . -lc_test -lstdc++ 
 // #cgo CFLAGS: -I ./
 // #include "c.h"
 import "C"
@@ -9,4 +25,14 @@ import "C"
 func main(){      
     C.test()     
 }
-'''
+```
+#cgo LDFLAGS:需要链接的库路径
+#cgo CFLAGS: c文件所在位置
+
+```
+/*
+#cgo LDFLAGS: -L/usr/local/lib -L../../build/src -lmyshare -lsnark -stdc++ -lgmp -lgmpxx
+#cgo CFLAGS: -I ../
+#include "wraplibsnark.hpp"
+*/
+```
