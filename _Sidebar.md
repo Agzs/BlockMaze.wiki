@@ -15,5 +15,9 @@
 ### 开发技巧
 [修改并编译web3.js文件](https://github.com/Agzs/VNT/wiki/%E4%BF%AE%E6%94%B9%E5%B9%B6%E7%BC%96%E8%AF%91web3.js%E6%96%87%E4%BB%B6)
 
-###FZQA
+### FZQA
 [CGO](https://github.com/Agzs/VNT/wiki/cgo)
+
+[MPT trie](https://github.com/Agzs/VNT/wiki/MPT-trie)
+
+[transaction 部分修改](https://github.com/Agzs/VNT/wiki/Transaction%E9%83%A8%E5%88%86%E4%BF%AE%E6%94%B9)
