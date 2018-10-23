@@ -34,3 +34,4 @@ type Trie struct {
 	cachegen, cachelimit uint16 // cachegen 缓存生成值，每次Commit会+1
 }
 ```
+
