@@ -1,4 +1,8 @@
 ```
+                             |——p2p广播交易-收到交易-继续广播和处理交易
+初始化-产生交易-签名-本地交易池|——处理交易—打包区块—共识上链-广播区块
+```
+```
 eth.sendMintTransaction()
 ↓↓↓
 func SendMintTransaction()    internal/ethapi/api.go
