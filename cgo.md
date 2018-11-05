@@ -36,8 +36,13 @@ func main(){
 #include "wraplibsnark.hpp"
 */
 ```
--lsnark是libsnark的动态库 -lmyshare是封装接口后的动态库  -lgmp -lgmp++一定要加（原因未知）  (此方法来自云象  使用libsnark.so来自zokrates拷贝  源libsnark进行了修改 不适用于该项目开发)
+-lsnark是libsnark的动态库 -lmyshare是封装接口后的动态库  -lgmp -lgmp++一定要加（原因在于内部引用类这两个库 可从cmakelist看出）  (此方法来自云象  使用libsnark.so来自zokrates拷贝  源libsnark进行了修改 不适用于该项目开发)
 
 ```
-该方法需修改cmakelist
+该方法需修改cmakelist，将所有cmakelist.txt中static改为shared
+
+/*
+#cgo LDFLAGS: -L/usr/local/lib -lzk_wrap -lzm -lff -lsnark -lstdc++  -lgmp -lgmpxx
+#include "../wraplibsnark.hpp"
+*/
 ```
