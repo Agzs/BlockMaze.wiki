@@ -46,3 +46,4 @@ func main(){
 #include "../wraplibsnark.hpp"
 */
 ```
+-lzk_wrap -lzm -lff -lsnark均需添加到/usr/local/lib中
