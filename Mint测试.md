@@ -58,6 +58,15 @@ uint64_t balance = uint64_t(30);
 ```
 结果：Verifying mint proof successfully!
 ***
+v_s = 0 v_old = 0 v=0
+```
+uint64_t value = uint64_t(0); 
+uint64_t value_old = uint64_t(0); 
+uint64_t value_s = uint64_t(0);
+uint64_t balance = uint64_t(30);
+```
+结果：Verifying mint proof successfully!
+***
 v_s > b
 ```
 uint64_t value = uint64_t(13); 
