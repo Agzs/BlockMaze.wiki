@@ -1,4 +1,4 @@
-传入数据需满足：v = v_old - v_s
+传入数据需满足：v = v_old - v_s  v_s < v_old
 ***
 
 v_old/value_old:转换前零知识余额对应的明文余额
@@ -48,11 +48,19 @@ uint64_t value_s = uint64_t(0);
 ```
 结果：generate redeem proof fail!
 ***
-v = 0
+v_s = v_old
 ```
 uint64_t value = uint64_t(0); 
 uint64_t value_old = uint64_t(12); 
 uint64_t value_s = uint64_t(12);
+```
+结果：generate redeem proof fail!
+***
+v_s > v_old
+```
+uint64_t value = uint64_t(-1); 
+uint64_t value_old = uint64_t(12); 
+uint64_t value_s = uint64_t(13);
 ```
 结果：generate redeem proof fail!
 ***
