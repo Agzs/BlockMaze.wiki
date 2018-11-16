@@ -75,3 +75,15 @@ uint64_t value_s = uint64_t(7);
 uint64_t balance = uint64_t(7);
 ```
 结果：generate mint proof fail!!!
+***
+对于负数情况，因为补码问题有时也会是对的
+```
+uint64_t value = uint64_t(8); 
+uint64_t value_old = uint64_t(-18446744073709551610); 
+uint64_t value_s = uint64_t(2);
+uint64_t balance = uint64_t(-18446744073709551610);  
+```
+结果：Verifying mint proof successfully!
+
+因为-18446744073709551610补码为6 且2<6，2+6=8
+***
