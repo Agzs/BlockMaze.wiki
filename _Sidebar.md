@@ -9,6 +9,8 @@
 ### 方案测试
 [存在的问题](https://github.com/Agzs/VNT/wiki/%E6%96%B9%E6%A1%88%E5%AD%98%E5%9C%A8%E7%9A%84%E9%97%AE%E9%A2%98)
 
+[Mint测试](https://github.com/Agzs/VNT/wiki/Mint%E6%B5%8B%E8%AF%95)
+
 ### 修改汇总
 
 
