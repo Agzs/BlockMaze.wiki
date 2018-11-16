@@ -86,4 +86,6 @@ uint64_t balance = uint64_t(-18446744073709551610);
 结果：Verifying mint proof successfully!
 
 因为-18446744073709551610补码为6 且2<6，2+6=8
+
+但是，由于value_s 和 balance为所有人都知道的参数变量，所以该问题可以避免。
 ***
