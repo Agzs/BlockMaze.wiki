@@ -1,0 +1,77 @@
+传入数据需满足：v = v_old + v_s && v_s < b
+
+***
+
+v_old/value_old:转换前零知识余额对应的明文余额
+
+v_s/value_s:需要被转换的明文余额
+
+v/value：转换后零知识余额对应的明文余额
+
+b/balance：转换前账户的明文余额
+
+***
+
+理想测试
+```
+uint64_t value = uint64_t(13); 
+uint64_t value_old = uint64_t(6); 
+uint64_t value_s = uint64_t(7);
+uint64_t balance = uint64_t(30);
+```
+结果：Verifying mint proof successfully!
+
+***
+v > v_old + v_s
+```
+uint64_t value = uint64_t(13); 
+uint64_t value_old = uint64_t(6); 
+uint64_t value_s = uint64_t(6);
+uint64_t balance = uint64_t(30);
+```
+结果：generate mint proof fail!!!
+***
+v < v_old + v_s
+```
+uint64_t value = uint64_t(12); 
+uint64_t value_old = uint64_t(6); 
+uint64_t value_s = uint64_t(7);
+uint64_t balance = uint64_t(30);
+```
+结果：generate mint proof fail!!!
+***
+v_old=0
+```
+uint64_t value = uint64_t(13); 
+uint64_t value_old = uint64_t(0); 
+uint64_t value_s = uint64_t(13);
+uint64_t balance = uint64_t(30);
+```
+结果：Verifying mint proof successfully!
+***
+v_s=0
+```
+uint64_t value = uint64_t(13); 
+uint64_t value_old = uint64_t(13); 
+uint64_t value_s = uint64_t(0);
+uint64_t balance = uint64_t(30);
+```
+结果：Verifying mint proof successfully!
+***
+v_s > b
+```
+uint64_t value = uint64_t(13); 
+uint64_t value_old = uint64_t(6); 
+uint64_t value_s = uint64_t(7);
+uint64_t balance = uint64_t(1);
+```
+结果：generate mint proof fail!!!
+***
+v_s = b
+```
+uint64_t value = uint64_t(13); 
+uint64_t value_old = uint64_t(6); 
+uint64_t value_s = uint64_t(7);
+uint64_t balance = uint64_t(7);
+```
+结果：generate mint proof fail!!!
