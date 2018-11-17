@@ -11,6 +11,14 @@
 
 [Mint测试](https://github.com/Agzs/VNT/wiki/Mint%E6%B5%8B%E8%AF%95)
 
+[Send测试]()
+
+[Update测试]()
+
+[Deposit测试]()
+
+[Redeem测试](https://github.com/Agzs/VNT/wiki/Redeem%E6%B5%8B%E8%AF%95)
+
 ### 修改汇总
 
 
