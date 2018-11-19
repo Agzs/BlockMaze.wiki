@@ -11,7 +11,7 @@
 
 [Mint测试](https://github.com/Agzs/VNT/wiki/Mint%E6%B5%8B%E8%AF%95)
 
-[Send测试]()
+[Send测试](https://github.com/Agzs/VNT/wiki/Send%E6%B5%8B%E8%AF%95)
 
 [Update测试]()
 
