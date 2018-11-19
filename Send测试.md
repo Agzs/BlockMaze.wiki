@@ -27,3 +27,17 @@ uint64_t value_s = uint64_t(20);
 ```
 结果：generate send proof fail!
 ***
+v_s =0
+```
+uint64_t value_old = uint64_t(20); 
+uint64_t value_s = uint64_t(0);
+```
+结果：Verifying send proof successfully!
+***
+v_s=0 v_old=0
+```
+uint64_t value_old = uint64_t(20); 
+uint64_t value_s = uint64_t(0);
+```
+结果：generate send proof fail!
+***
