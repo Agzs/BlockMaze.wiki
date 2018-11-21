@@ -111,6 +111,7 @@ uint64_t balance = uint64_t(30);
 结果：Verifying mint proof successfully!!!
 ***
 现改变sn_old（变为wrong_sn_old）再来验证proof
+```
 uint256 wrong_sn_old = uint256S("666");
 uint256 cmtA_old = note_old.cm();
 uint256 cmtA = note.cm();
@@ -134,6 +135,7 @@ uint64_t balance = uint64_t(30);
 结果：Verifying mint proof unsuccessfully!!!
 ***
 现改变cmtA（变为wrong_cmtA）再来验证proof
+```
 uint256 sn_old = uint256S("123456");
 uint256 cmtA_old = note_old.cm();
 uint256 wrong_cmtA = note_old.cm();
