@@ -99,6 +99,7 @@ uint64_t balance = uint64_t(-18446744073709551610);
 但是，由于value_s 和 balance为所有人都知道的参数变量，所以该问题可以避免。
 ***
 利用以下初始值能验证mint proof成功
+```
 uint256 sn_old = uint256S("123456");
 uint256 cmtA_old = note_old.cm();
 uint256 cmtA = note.cm();
@@ -121,6 +122,7 @@ uint64_t balance = uint64_t(30);
 结果：Verifying mint proof unsuccessfully!!!
 ***
 现改变cmtA_old（变为wrong_cmtA_old）再来验证proof
+```
 uint256 sn_old = uint256S("123456");
 uint256 wrong_cmtA_old = note.cm();
 uint256 cmtA = note.cm();
