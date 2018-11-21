@@ -41,8 +41,8 @@ uint64_t value_s = uint64_t(0);
 ```
 结果：generate send proof fail!
 ***
-***
-验证proof时的测试参数及测试结果：
+
+验证proof时的测试参数及测试结果如下：
 
 (1)当
 ```
@@ -60,7 +60,7 @@ Verifying send proof successfully!!!
 uint256 wrong_sn_old = uint256S("666");
 uint256 cmtS = notes.cm();
 ```
-wrong_sn_old为错误的参数，验证proof时不通过。
+wrong_sn_old为错误的验证参数，验证proof时不通过。
 结果：verify result = 0
 
 Verifying send proof unsuccessfully!!!
@@ -70,7 +70,7 @@ Verifying send proof unsuccessfully!!!
 uint256 sn_old = uint256S("123456");
 uint256 wrong_cmtS = note_old.cm();
 ```
-wrong_cmtS为错误的参数，验证proof时不通过。
+wrong_cmtS为错误的验证参数，验证proof时不通过。
 结果：verify result = 0
 
 Verifying send proof unsuccessfully!!!
