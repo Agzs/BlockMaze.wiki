@@ -65,6 +65,7 @@ uint64_t value_s = uint64_t(13);
 结果：generate redeem proof fail!
 ***
 验证proof时的测试参数及测试结果
+
 （1）sn_old，value_s，cmtA_old，cmtA为生成proof时的正确参数：
 ```
 uint256 sn_old = uint256S("123456");
