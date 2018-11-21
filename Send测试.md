@@ -41,4 +41,29 @@ uint64_t value_s = uint64_t(0);
 ```
 结果：generate send proof fail!
 ***
-
+***
+Verify proof test of use wrong test data
+(1)当
+```
+uint256 sn_old = uint256S("123456");
+uint256 cmtS = notes.cm();
+```
+verify result = 1
+Verifying send proof successfully!!!
+***
+(2)当
+```
+uint256 wrong_sn_old = uint256S("666");
+uint256 cmtS = notes.cm();
+```
+verify result = 0
+Verifying send proof unsuccessfully!!!
+***
+(3)当
+```
+uint256 sn_old = uint256S("123456");
+uint256 wrong_cmtS = note_old.cm();
+```
+verify result = 0
+Verifying send proof unsuccessfully!!!
+***
