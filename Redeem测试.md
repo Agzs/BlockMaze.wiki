@@ -66,46 +66,51 @@ uint64_t value_s = uint64_t(13);
 ***
 验证proof时的测试参数及测试结果
 （1）sn_old，value_s，cmtA_old，cmtA为生成proof时的正确参数：
+```
 uint256 sn_old = uint256S("123456");
 uint256 cmtA_old = note_old.cm();
 uint256 cmtA = note.cm();
 uint64_t value_s = uint64_t(7);
+```
 验证proof通过，结果:
-verify result = 1
 Verifying send proof successfully!!!
 ***
 （2）value_s，cmtA_old，cmtA为生成proof时的正确参数，sn_old为错误参数：
+```
 uint256 wrong_sn_old = uint256S("666");
 uint256 cmtA_old = note_old.cm();
 uint256 cmtA = note.cm();
 uint64_t value_s = uint64_t(7);
+```
 验证proof不通过，结果:
-verify result = 0
 Verifying redeem proof unsuccessfully!!!
 ***
 （3）sn_old，cmtA_old，cmtA为生成proof时的正确参数，value_s为错误参数:
+```
 uint256 sn_old = uint256S("123456");
 uint256 cmtA_old = note_old.cm();
 uint256 cmtA = note.cm();
 uint64_t wrong_value_s = uint64_t(8);
+```
 验证proof不通过，结果:
-verify result = 0
 Verifying redeem proof unsuccessfully!!!
 ***
 （4）sn_old，value_s，cmtA为生成proof时的正确参数，cmtA_old为错误参数:
+```
 uint256 sn_old = uint256S("123456");
 uint256 wrong_cmtA_old = note.cm();
 uint256 cmtA = note.cm();
 uint64_t value_s = uint64_t(7);
+```
 验证proof不通过，结果:
-verify result = 0
 Verifying redeem proof unsuccessfully!!!
 ***
 （5）sn_old，value_s，cmtA_old为生成proof时的正确参数，cmtA为错误参数:
+```
 uint256 sn_old = uint256S("123456");
 uint256 cmtA_old = note_old.cm();
 uint256 wrong_cmtA = note_old.cm();
 uint64_t value_s = uint64_t(7);
+```
 验证proof不通过，结果:
-verify result = 0
 Verifying redeem proof unsuccessfully!!!
