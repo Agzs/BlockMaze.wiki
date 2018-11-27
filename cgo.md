@@ -38,6 +38,8 @@ func main(){
 ```
 -lsnark是libsnark的动态库 -lmyshare是封装接口后的动态库  -lgmp -lgmp++一定要加（原因在于内部引用类这两个库 可从cmakelist看出）  (此方法来自云象  使用libsnark.so来自zokrates拷贝  源libsnark进行了修改 不适用于该项目开发)
 
+目前将部分动态库拷贝至/usr/local/lib下   如运行go程序时提示找不到动态库，需要export LD_LIBRARY_PATH=/usr/local/lib命令行输入，此方法仅本次有效
+
 ```
 该方法需修改cmakelist，将所有cmakelist.txt中static改为shared
 
