@@ -13,9 +13,9 @@
 
 [Send测试](https://github.com/Agzs/VNT/wiki/Send%E6%B5%8B%E8%AF%95)
 
-[Update测试]()
+[Update测试](https://github.com/Agzs/VNT/wiki/Update%E6%B5%8B%E8%AF%95)
 
-[Deposit测试]()
+[Deposit测试](https://github.com/Agzs/VNT/wiki/Deposit%E6%B5%8B%E8%AF%95)
 
 [Redeem测试](https://github.com/Agzs/VNT/wiki/Redeem%E6%B5%8B%E8%AF%95)
 
