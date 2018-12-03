@@ -57,17 +57,16 @@ uint64_t value_old = uint64_t(0);
 uint64_t value_s = uint64_t(0);
 ```
 结果：generate deposit proof fail!!!
-***
-对于负数情况，因为补码问题有时也会是对的
-```
-uint64_t value = uint64_t(8); 
-uint64_t value_old = uint64_t(-18446744073709551610); 
-uint64_t value_s = uint64_t(2);
-uint64_t balance = uint64_t(-18446744073709551610);  
-```
-结果：Verifying mint proof successfully!
 
-因为-18446744073709551610补码为6 且2<6，2+6=8
-
-但是，由于value_s 和 balance为所有人都知道的参数变量，所以该问题可以避免。
 ***
+生成proof
+***
+理想测试
+```
+uint256 cmtS = note_s.cm();
+uint256 cmtB_old = note_old.cm();
+uint256 cmtB = note.cm();
+uint256 rt = wit.root();
+auto path = wit.path();
+```
+结果：
