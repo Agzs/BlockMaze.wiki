@@ -193,7 +193,7 @@ pb.is_satisfied() is 0
 
 generate update proof fail!!!
 ***
-通过 bool result 验证生成 proof 之后验证成功
+通过 bool result 验证生成 proof 之后，能否成功验证proof
 
 (1) rt, cmtA_old, cmtA 为产生 proof 之后可以验证成功的正确参数:
 ```
@@ -227,10 +227,11 @@ uint256 cmtA = note.cm();
 ```
 产生proof之后验证不成功，结果为：
 
-
 verify result = 0
 
 Verifying update proof unsuccessfully!!!
+***
+
 (4) cmtA_old, cmtA 为产生 proof 之后可以验证成功的正确参数, rt 为错误参数：
 ```
 uint256 wrong_rt = wrong_wit.root();
