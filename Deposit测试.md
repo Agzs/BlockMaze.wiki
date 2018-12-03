@@ -14,37 +14,36 @@ b/balance：转换前账户的明文余额
 
 理想测试
 ```
-uint64_t value = uint64_t(13); 
-uint64_t value_old = uint64_t(6); 
-uint64_t value_s = uint64_t(7);
+uint64_t value = uint64_t(264); 
+uint64_t value_old = uint64_t(255); 
+uint64_t value_s = uint64_t(9);
 uint64_t balance = uint64_t(30);
 ```
-结果：Verifying mint proof successfully!
-
+结果：Verifying deposit proof successfully!!!
 ***
 v > v_old + v_s
 ```
-uint64_t value = uint64_t(13); 
-uint64_t value_old = uint64_t(6); 
-uint64_t value_s = uint64_t(6);
+uint64_t value = uint64_t(264); 
+uint64_t value_old = uint64_t(250); 
+uint64_t value_s = uint64_t(9);
 uint64_t balance = uint64_t(30);
 ```
-结果：generate mint proof fail!!!
+结果：generate deposit proof fail!!!
 ***
 v < v_old + v_s
 ```
-uint64_t value = uint64_t(12); 
-uint64_t value_old = uint64_t(6); 
-uint64_t value_s = uint64_t(7);
+uint64_t value = uint64_t(261); 
+uint64_t value_old = uint64_t(255); 
+uint64_t value_s = uint64_t(9);
 uint64_t balance = uint64_t(30);
 ```
-结果：generate mint proof fail!!!
+结果：generate deposit proof fail!!!
 ***
 v_old=0
 ```
-uint64_t value = uint64_t(13); 
+uint64_t value = uint64_t(264); 
 uint64_t value_old = uint64_t(0); 
-uint64_t value_s = uint64_t(13);
+uint64_t value_s = uint64_t(264);
 uint64_t balance = uint64_t(30);
 ```
 结果：Verifying mint proof successfully!
