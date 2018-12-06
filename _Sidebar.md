@@ -6,6 +6,8 @@
 ### 方案实现
 [实现细节思考](https://github.com/Agzs/VNT/wiki/%E6%96%B9%E6%A1%88%E5%AE%9E%E7%8E%B0%E7%BB%86%E8%8A%82%E6%80%9D%E8%80%83)
 
+[基本电路设计](https://github.com/Agzs/VNT/wiki/%E5%9F%BA%E6%9C%AC%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1)
+
 ### 方案测试
 [存在的问题](https://github.com/Agzs/VNT/wiki/%E6%96%B9%E6%A1%88%E5%AD%98%E5%9C%A8%E7%9A%84%E9%97%AE%E9%A2%98)
 
