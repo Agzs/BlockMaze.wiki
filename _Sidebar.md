@@ -19,7 +19,17 @@
 
 [Redeem测试](https://github.com/Agzs/VNT/wiki/Redeem%E6%B5%8B%E8%AF%95)
 
-### 修改汇总
+### 修改汇总 
+
+[Mint实现](https://github.com/Agzs/VNT/wiki/Mint%E5%AE%9E%E7%8E%B0)
+
+[Send实现](https://github.com/Agzs/VNT/wiki/Send%E5%AE%9E%E7%8E%B0)
+
+[Update实现](https://github.com/Agzs/VNT/wiki/Update%E5%AE%9E%E7%8E%B0)
+
+[Deposit实现](https://github.com/Agzs/VNT/wiki/Deposit%E5%AE%9E%E7%8E%B0)
+
+[Redeem实现](https://github.com/Agzs/VNT/wiki/Redeem%E5%AE%9E%E7%8E%B0)
 
 [libsnark遇到的大“坑”](https://github.com/Agzs/VNT/wiki/libsnark%E9%81%87%E5%88%B0%E7%9A%84%E5%A4%A7%E2%80%9C%E5%9D%91%E2%80%9D)
 
