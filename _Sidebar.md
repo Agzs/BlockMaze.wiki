@@ -32,3 +32,5 @@
 [MPT trie](https://github.com/Agzs/VNT/wiki/MPT-trie)
 
 [transaction 部分修改](https://github.com/Agzs/VNT/wiki/Transaction%E9%83%A8%E5%88%86%E4%BF%AE%E6%94%B9)
+
+[简易以太坊测试](https://github.com/Agzs/VNT/wiki/%E4%BB%A5%E5%A4%AA%E5%9D%8A%E6%B5%8B%E8%AF%95%E6%96%87%E6%A1%A3)
