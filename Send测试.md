@@ -51,8 +51,8 @@ uint256 cmtS = notes.cm();
 ```
 
 sn_old，cmtS为生成proof时的参数，验证proof时通过。
-结果：verify result = 1
 
+结果：verify result = 1
 Verifying send proof successfully!!!
 ***
 (2)当
@@ -61,8 +61,8 @@ uint256 wrong_sn_old = uint256S("666");
 uint256 cmtS = notes.cm();
 ```
 wrong_sn_old为错误的验证参数，验证proof时不通过。
-结果：verify result = 0
 
+结果：verify result = 0
 Verifying send proof unsuccessfully!!!
 ***
 (3)当
@@ -71,7 +71,7 @@ uint256 sn_old = uint256S("123456");
 uint256 wrong_cmtS = note_old.cm();
 ```
 wrong_cmtS为错误的验证参数，验证proof时不通过。
-结果：verify result = 0
 
+结果：verify result = 0
 Verifying send proof unsuccessfully!!!
 ***
