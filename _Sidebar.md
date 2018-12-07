@@ -24,11 +24,7 @@
 - [Deposit测试](https://github.com/Agzs/VNT/wiki/Deposit%E6%B5%8B%E8%AF%95)
 - [Redeem测试](https://github.com/Agzs/VNT/wiki/Redeem%E6%B5%8B%E8%AF%95)
 
-### 3.2 go-ethereum模块测试
-
-### 3.3 cgo模块测试
-
-### 3.4 整体测试
+### 3.2 整体测试
 
 ## 4. 修改汇总 
 ### 4.1 libsnark模块修改汇总
