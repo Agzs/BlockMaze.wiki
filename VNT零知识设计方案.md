@@ -128,7 +128,7 @@ B对于记录在区块链上的转账交易`TxSend=(snA, cmts, auxA, proofs)`, B
 4) Deposit: 可见信息为`TxDeposit=(rtcmt, snB, cmt’B, pkB, pk’B, sigB, proofd)`，其中rtcmt是公开的所有cmt构成的默克尔树的根，因此矿工或局外人仅知道B(pkB)的余额因为某个转账cmts增加了相应的金额。
 5) Redeem：将零知识余额转化成明文余额，这部分余额金额可见
 
-#### (四) 小结：
+### (四) 小结：
 * 在每个区块需要增加由cmts（由Send操作产生）构成的默克尔树，参考Zerocash的实现机制，其主要目的是隐藏更新、存入账户时cmts与转账人、收款人之间的关联关系；
 * 需要产生多种不同的零知识证明: proof_s, proof_u, proof_d.等与之对应的，系统中需要增加多种不同的交易类型。
 * 客户端(数字钱包)需要存储账户的序列号snA和随机数rA.
