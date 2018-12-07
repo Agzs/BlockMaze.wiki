@@ -34,7 +34,7 @@
 - [Deposit实现](https://github.com/Agzs/VNT/wiki/Deposit%E5%AE%9E%E7%8E%B0)
 - [Redeem实现](https://github.com/Agzs/VNT/wiki/Redeem%E5%AE%9E%E7%8E%B0)
 
-### 4.2 go-ethereum模块修改汇总
+### 4.2 ethereum模块修改汇总
 
 ### 4.3 cgo模块修改汇总
 
