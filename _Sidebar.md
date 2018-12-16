@@ -27,15 +27,10 @@
 - [Redeem测试](https://github.com/Agzs/VNT/wiki/Redeem%E6%B5%8B%E8%AF%95)
 
 ### 3.2 整体测试
-
 - [张桐](https://github.com/Agzs/VNT/wiki/zhangtong)
-
 - [刘卫壮](https://github.com/Agzs/VNT/wiki/liuweizhuang)
-
 - [杨崇彬](https://github.com/Agzs/VNT/yangchongbin)
-
 - [魏中尧](https://github.com/Agzs/VNT/wiki/weizhongyao)
-
 - [吉晓辉](https://github.com/Agzs/VNT/wiki/jixiaohui)
 
 ## 4. 修改汇总 
