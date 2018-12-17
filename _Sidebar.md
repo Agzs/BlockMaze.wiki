@@ -29,7 +29,7 @@
 ### 3.2 整体测试
 - [张桐](https://github.com/Agzs/VNT/wiki/zhangtong)
 - [刘卫壮](https://github.com/Agzs/VNT/wiki/liuweizhuang)
-- [杨崇彬](https://github.com/Agzs/VNT/yangchongbin)
+- [杨崇彬](https://github.com/Agzs/VNT/chongbin)
 - [魏中尧](https://github.com/Agzs/VNT/wiki/weizhongyao)
 - [吉晓辉](https://github.com/Agzs/VNT/wiki/jixiaohui)
 
