@@ -7,6 +7,8 @@ Update：ABC进行Update操作，并用另外一个节点挖矿，proof验证成
 Deposit：BCD进行Deposit操作，并用另外一个节点挖矿，proof验证成功。
 Redeem：ABC进行Redeem操作，并用另外一个节点挖矿，proof验证成功。
 ```
+***
+```
 测试2：
 ABCD四个节点互连：
 Mint：A（Mint），B（Mint），C（Mint），D（Mint）
