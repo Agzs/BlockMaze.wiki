@@ -26,3 +26,12 @@ Send：B给C 发送Send交易，proof验证成功。C给D 发送Send交易，pro
 Update:BCD执行Update交易，proof验证成功。
 Deposit：CDB执行Deposit交易，proof验证成功。
 Redeem：BCD执行Redeem操作，proof验证成功。
+```
+***
+```
+测试4（Update时传入错误的txHash参数）：
+AB两个节点，互连。
+Mint：AB执行Mint操作，proof验证成功。
+Send：A给B发送Send交易，proof验证成功。产生txHash（A），B给A发送Send交易，proof验证成功，产生txHash（B）。
+Update：B执行Update操作，传入txHash（A），打印：Error: can't generate proof。
+```
