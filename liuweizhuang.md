@@ -35,3 +35,13 @@ Mint：AB执行Mint操作，proof验证成功。
 Send：A给B发送Send交易，proof验证成功。产生txHash（A），B给A发送Send交易，proof验证成功，产生txHash（B）。
 Update：B执行Update操作，传入txHash（A），打印：Error: can't generate proof。
 ```
+***
+```
+测试5（Send操作完只能执行Update操作）：
+ABCD四个节点，BCD都和A连接。A只作为挖矿节点，BCD执行各种交易。
+Mint：BCD执行Mint操作，proof验证成功。
+Send：B给C执行Send操作，C给D执行Send操作，D给B执行Send操作，proof都验证成功。
+Deposit：此时C执行Deposit操作，正常不成功，因为C还没有Update，结果不成功。
+Update：C执行Update操作，proof验证成功。D执行Update操作，proof验证成功。
+```
+***
