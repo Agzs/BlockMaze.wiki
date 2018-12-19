@@ -59,3 +59,13 @@ Update：D执行Update操作，proof验证成功。
 Redeem：D执行Update操作，proof验证成功。
 ```
 ***
+```
+测试7（不同ip下账户间的执行交易）：
+在一台电脑创建一个节点A，另一台电脑创建BC，C只用来挖矿，AB用来交易，ABC建立连接。
+Mint：AB执行Mint操作，proof验证成功。
+Send：A给B执行Send操作，B给A执行Send操作，proof验证成功。
+Update：AB执行Update操作，proof验证成功。
+Deposit：AB执行Deposit操作，proof验证成功。
+Redeem：AB执行Redeem操作，proof验证成功。
+```
+***
