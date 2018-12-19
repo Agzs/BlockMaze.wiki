@@ -54,5 +54,8 @@ Update：C执行Update操作。
 Deposit：此时C执行两次Deposit操作，proof验证成功。
 Update：B执行Update操作，proof验证成功。
 Deposit：B执行Deposit操作，proof验证成功。
+Redeem:BC执行Redeem操作，proof验证成功。D执行Redeem操作，验证proof失败，打印：cannot send Redeem after sendTx。因为D没有执行Update。
+Update：D执行Update操作，proof验证成功。
+Redeem：D执行Update操作，proof验证成功。
 ```
 ***
