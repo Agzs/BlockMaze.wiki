@@ -1,16 +1,23 @@
 Test 1:
 ***
 启动A、B、C、D四个节点，A与B、C、D相连，A只挖矿：
+
 （1）B 执行mint    ，结果：Verifying mint proof successfully!!!；
+
 （2）B 执行send给C ，结果：Verifying send proof successfully!!!；
+
 （3）B 执行update  ，结果：Verifying update proof successfully!!!；
+
 （4）B 执行send给D ，结果：Verifying send proof successfully!!!；
+
 （5）B 执行update  ，结果：Verifying update proof successfully!!!；
 ***
 Test 2：
 ***
 启动A、B、C、D四个节点，A与B、C、D相连，A只挖矿：
+
 （1）B、C 都执行mint      ，结果：Verifying mint proof successfully!!!；
+
 （2）B、C 都执行send给D   ，结果：Verifying send proof successfully!!!；
 （3）D    执行两次deposit ，结果：Verifying deposit proof successfully!!!；
 ***
