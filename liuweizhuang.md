@@ -45,3 +45,14 @@ Deposit：此时C执行Deposit操作，正常不成功，因为C还没有Update�
 Update：C执行Update操作，proof验证成功。D执行Update操作，proof验证成功。
 ```
 ***
+```
+测试6（Deposit执行前必须执行Update）：
+ABCD四个节点，BCD都和A连接。A只作为挖矿节点，BCD执行各种交易。
+Mint：BCD执行Mint操作，proof验证成功。
+Send：B给C执行Send操作，D给C执行Send操作，C给B执行Send操作，proof都验证成功。
+Update：C执行Update操作。
+Deposit：此时C执行两次Deposit操作，proof验证成功。
+Update：B执行Update操作，proof验证成功。
+Deposit：B执行Deposit操作，proof验证成功。
+```
+***
