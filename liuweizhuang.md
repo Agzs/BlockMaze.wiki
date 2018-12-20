@@ -69,3 +69,12 @@ Deposit：AB执行Deposit操作，proof验证成功。
 Redeem：AB执行Redeem操作，proof验证成功。
 ```
 ***
+```
+测试8（五台电脑不同ip终端建立连接，执行正常操作过程）：
+五台电脑，六个节点，其中一台两个节点，一个节点生成的账户专门用来挖矿，另一个一个和另外四个执行交易。交易账户分别为：ABCDE
+挖矿节点账户始终处于挖矿状态，B先给ACDE发送普通账户余额，确保初始账户都有明文余额。
+Mint:ABCDE执行Mint操作，proof都验证成功。
+Send：A给B send，B给C send，C给D send，D给E Send，E给A send，proof都验证成功，并记录下send txHash。
+Update：ABCDE执行Update操作，proof验证成功。
+Deposit：ABCDE执行Deposit操作，proof验证成功。
+Redeem：ABCDE执行Redeem操作，proof验证成功。
