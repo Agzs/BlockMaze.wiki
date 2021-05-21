@@ -27,11 +27,11 @@
 - [Redeem测试](https://github.com/Agzs/VNT/wiki/Redeem%E6%B5%8B%E8%AF%95)
 
 ### 3.2 整体测试
-- [张桐](https://github.com/Agzs/VNT/wiki/zhangtong)
-- [刘卫壮](https://github.com/Agzs/VNT/wiki/liuweizhuang)
-- [杨崇彬](https://github.com/Agzs/VNT/wiki/yang)
-- [魏中尧](https://github.com/Agzs/VNT/wiki/weizhongyao)
-- [吉晓辉](https://github.com/Agzs/VNT/wiki/jixiaohui)
+- [zhangtong](https://github.com/Agzs/VNT/wiki/zhangtong)
+- [weizhuang](https://github.com/Agzs/VNT/wiki/liuweizhuang)
+- [chongbin](https://github.com/Agzs/VNT/wiki/yang)
+- [zhongyao](https://github.com/Agzs/VNT/wiki/weizhongyao)
+- [xiaohui](https://github.com/Agzs/VNT/wiki/jixiaohui)
 
 ## 4. 修改汇总 
 ### 4.1 libsnark模块修改汇总
